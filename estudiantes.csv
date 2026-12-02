@@ -1,0 +1,7 @@
+codigo,nombre,ciclo,nota1,nota2,nota3,clases_asistidas,clases_totales,cursos_desaprobados,meses_deuda,trabaja
+U001,Ana Torres,3,14,15,13,30,32,0,0,no
+U002,Luis Quispe,2,9,10,8,20,32,3,2,si
+U003,María Rojas,4,12,11,10,24,32,1,0,si
+U004,Jorge Huamán,1,8,11,9,21,32,2,3,si
+U005,Carla Mendoza,5,16,17,15,31,32,0,1,no
+U006,Pedro Salazar,3,11,12,10,27,32,1,2,si

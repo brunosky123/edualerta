@@ -1,0 +1,11 @@
+=== EduAlerta - Reporte de alerta temprana ===
+Código Nombre           Prom  Asist%  Puntaje  Nivel  Recomendaciones
+U002   Luis Quispe       9.0    62.5     71.2  ALTO   Tutoría académica, Consejería por inasistencia, Evaluación de beca/apoyo, Reforzamiento de cursos
+U004   Jorge Huamán      9.3    65.6     65.3  ALTO   Tutoría académica, Consejería por inasistencia, Evaluación de beca/apoyo, Reforzamiento de cursos
+U006   Pedro Salazar    11.0    84.4     40.7  MEDIO  Evaluación de beca/apoyo
+U003   María Rojas      11.0    75.0     39.7  MEDIO  Seguimiento regular
+U001   Ana Torres       14.0    93.8     15.8  BAJO   Seguimiento regular
+U005   Carla Mendoza    16.0    96.9     13.2  BAJO   Seguimiento regular
+
+Promedio general: 11.72
+Distribución de riesgo: {'ALTO': 2, 'MEDIO': 2, 'BAJO': 2}
